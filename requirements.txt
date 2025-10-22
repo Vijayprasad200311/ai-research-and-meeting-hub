@@ -1,0 +1,12 @@
+transformers
+torch
+langchain
+langchain-community
+langchain-huggingface
+langchain-core
+faiss-cpu
+PyMuPDF
+openai-whisper
+sentence-transformers
+flask
+flask-cors
